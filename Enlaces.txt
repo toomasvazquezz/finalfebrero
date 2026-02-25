@@ -1,0 +1,3 @@
+https://sebitaterrazo.github.io/tienda/techstore-demo.html  --> Este es el enlace al frontend del proyecto
+https://github.com/SebitaTerrazo/tienda --> Este es el link al repositorio de github con backend integrado
+
